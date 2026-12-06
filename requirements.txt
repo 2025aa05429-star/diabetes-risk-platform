@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+ipykernel
+fastapi
+uvicorn
+streamlit
+apscheduler
+python-dotenv
+APScheduler>=3.10,<4.0
