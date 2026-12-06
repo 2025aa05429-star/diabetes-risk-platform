@@ -1,13 +1,17 @@
-pandas
-numpy
-matplotlib
-seaborn
-scikit-learn
-jupyter
-ipykernel
+
+# API and model inference
 fastapi
 uvicorn
-streamlit
-apscheduler
-python-dotenv
+numpy
+pandas
+scikit-learn==1.9.1
+joblib
+
+# DataOps and monitoring
 APScheduler>=3.10,<4.0
+python-dotenv
+
+# Dashboard and EDA
+streamlit
+matplotlib
+seaborn
