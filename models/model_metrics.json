@@ -1,0 +1,89 @@
+{
+    "training_timestamp": "2026-12-06T05:50:28.572319+00:00",
+    "dataset_records": 96146,
+    "training_records": 76916,
+    "testing_records": 19230,
+    "positive_class_percentage": 8.82,
+    "accuracy": 0.9587,
+    "precision": 0.7707,
+    "recall": 0.7571,
+    "f1_score": 0.7638,
+    "roc_auc": 0.9654,
+    "specificity": 0.9782,
+    "baseline_accuracy": 0.9118,
+    "confusion_matrix": {
+        "true_negative": 17152,
+        "false_positive": 382,
+        "false_negative": 412,
+        "true_positive": 1284
+    },
+    "classification_report": {
+        "0": {
+            "precision": 0.9765429287178319,
+            "recall": 0.9782137561309456,
+            "f1-score": 0.9773776283548921,
+            "support": 17534.0
+        },
+        "1": {
+            "precision": 0.7707082833133253,
+            "recall": 0.7570754716981132,
+            "f1-score": 0.7638310529446758,
+            "support": 1696.0
+        },
+        "accuracy": 0.9587103484139365,
+        "macro avg": {
+            "precision": 0.8736256060155786,
+            "recall": 0.8676446139145294,
+            "f1-score": 0.8706043406497839,
+            "support": 19230.0
+        },
+        "weighted avg": {
+            "precision": 0.9583892335225098,
+            "recall": 0.9587103484139365,
+            "f1-score": 0.9585437754221969,
+            "support": 19230.0
+        }
+    },
+    "top_features": [
+        {
+            "feature": "numeric__HbA1c_level",
+            "importance": 0.34643620957319543
+        },
+        {
+            "feature": "numeric__blood_glucose_level",
+            "importance": 0.2677059953419992
+        },
+        {
+            "feature": "numeric__age",
+            "importance": 0.18792871755810134
+        },
+        {
+            "feature": "numeric__bmi",
+            "importance": 0.12858929967438346
+        },
+        {
+            "feature": "numeric__hypertension",
+            "importance": 0.02519269895074814
+        },
+        {
+            "feature": "numeric__heart_disease",
+            "importance": 0.014297982404939739
+        },
+        {
+            "feature": "categorical__smoking_history_No Info",
+            "importance": 0.009892277609142965
+        },
+        {
+            "feature": "categorical__smoking_history_former",
+            "importance": 0.005040393405286556
+        },
+        {
+            "feature": "categorical__smoking_history_never",
+            "importance": 0.0030662201981060877
+        },
+        {
+            "feature": "categorical__gender_Male",
+            "importance": 0.0028326107152681027
+        }
+    ]
+}

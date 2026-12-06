@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Secrets
+*.pem
+*.key
+secrets/
+
+# Logs
+logs/
+*.log
+
+# Generated data
+data/processed/
+
+# Large trained model (transfer separately to EC2)
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+etc/
+
+# IDE
+.vscode/
+.idea/
